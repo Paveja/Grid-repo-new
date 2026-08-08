@@ -1,0 +1,13 @@
+{
+  "id": "1",
+  "subject": "Implement interactive number grid",
+  "description": "Add selectable number tiles, number-to-word conversion for 1–100, and accessible selected-word feedback while preserving the responsive 10×10 layout.",
+  "activeForm": "Implementing interactive number grid",
+  "metadata": {},
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": [],
+  "createdAt": "2026-08-08T10:32:45.541Z",
+  "updatedAt": "2026-08-08T10:34:05.329Z",
+  "owner": null
+}

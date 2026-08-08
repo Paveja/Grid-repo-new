@@ -71,10 +71,52 @@ h1 {
   line-height: 1.5;
 }
 
+.selection {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: clamp(1.5rem, 4vw, 2.5rem);
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.selection-label {
+  color: var(--text-secondary);
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.selection-value {
+  margin: 0;
+  color: var(--accent);
+  font-size: clamp(1.25rem, 3vw, 2rem);
+  font-weight: 650;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  text-align: right;
+}
+
+.selection-value.is-placeholder {
+  color: var(--text-secondary);
+  font-size: clamp(0.9rem, 2vw, 1rem);
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
 .grid {
   display: grid;
   grid-template-columns: repeat(10, minmax(0, 1fr));
   gap: var(--space-grid);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.grid li {
+  min-width: 0;
 }
 
 .tile {
@@ -82,8 +124,11 @@ h1 {
   aspect-ratio: 1;
   place-items: center;
   border: 1px solid var(--border);
+  width: 100%;
+  padding: 0;
   background: var(--surface);
   color: var(--text-primary);
+  cursor: pointer;
   font-size: clamp(0.78rem, 2vw, 1.15rem);
   font-variant-numeric: tabular-nums;
   line-height: 1;
@@ -97,9 +142,15 @@ h1 {
   transform: translateY(-2px);
 }
 
-.tile:focus-within {
+.tile:focus-visible {
   outline: 3px solid color-mix(in srgb, var(--accent) 35%, transparent);
   outline-offset: 2px;
+}
+
+.tile.is-selected {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--surface);
 }
 
 @media (max-width: 520px) {
