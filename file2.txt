@@ -1,0 +1,3 @@
+This is another sample text file.
+It demonstrates creating multiple files in the project.
+You can use this file for testing or as a template.
